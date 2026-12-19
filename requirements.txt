@@ -1,0 +1,5 @@
+streamlit
+groq
+anthropic
+pandas
+pypdf
